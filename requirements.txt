@@ -7,7 +7,7 @@ matplotlib
 numpy==1.26.2
 omegaconf
 protobuf
-pvfalcon==2.0.0
+pvfalcon==2.1.0
 pyannote.audio==3.1.1
 pyannote.metrics==3.2.1
 requests
